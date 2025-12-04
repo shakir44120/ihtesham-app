@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
+import 'sign_up_screen.dart';
+
 class SignInScreen extends StatelessWidget {
   const SignInScreen({super.key});
 
@@ -105,7 +107,14 @@ class SignInScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Text('Don\'t have an account?'),
-            TextButton(onPressed: () {}, child: const Text('Sign Up')),
+            TextButton(
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => const SignUpScreen()),
+                );
+              },
+              child: const Text('Sign Up'),
+            ),
           ],
         ),
       ),
